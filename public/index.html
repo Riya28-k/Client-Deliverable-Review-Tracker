@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Client Deliverable Review Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Client Deliverable Review Tracker</h1>
+        <p>Manage, submit and review client deliverables efficiently.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Welcome to Your Dashboard</h2>
+            <p>Submit your project deliverables and track their review status.</p>
+        </section>
+
+        <!-- Submission Section -->
+        <section class="card">
+
+            <h2>Submit New Deliverable</h2>
+
+            <form id="submissionForm">
+
+                <label for="title">Deliverable Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter deliverable title"
+                    required
+                >
+
+                <label for="githubUrl">GitHub Repository URL</label>
+                <input
+                    type="url"
+                    id="githubUrl"
+                    placeholder="https://github.com/username/repository"
+                    required
+                >
+
+                <label for="description">Description</label>
+                <textarea
+                    id="description"
+                    placeholder="Describe your deliverable..."
+                    rows="4"
+                ></textarea>
+
+                <button type="submit" id="submitBtn">
+                    Submit Deliverable
+                </button>
+
+                <p id="formMessage" class="message"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Review Section -->
+        <section class="card">
+
+            <h2>Review Deliverables</h2>
+
+            <div id="deliverables">
+                <p>Loading deliverables...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "client-deliverable-review-tracker",
+  "version": "1.0.0",
+  "description": "Client Deliverable Review Tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

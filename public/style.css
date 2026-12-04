@@ -1,0 +1,328 @@
+
+/* =====================================
+   CLIENT DELIVERABLE REVIEW TRACKER
+   Professional Dashboard Design
+===================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #3157a4;
+    --primary-dark: #23427f;
+    --navy: #172b4d;
+    --background: #f4f6fb;
+    --white: #ffffff;
+    --text: #243047;
+    --muted: #718096;
+    --border: #e2e8f0;
+    --success: #16865b;
+    --success-bg: #e7f7ef;
+    --warning: #b7791f;
+    --warning-bg: #fff5df;
+    --danger: #c03939;
+    --danger-bg: #fff0f0;
+    --shadow: 0 8px 25px rgba(30, 50, 90, 0.07);
+}
+
+/* Page */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(120deg, #172b4d, #3157a4);
+    color: var(--white);
+    padding: 30px 7%;
+    box-shadow: 0 4px 15px rgba(20, 40, 80, 0.15);
+}
+
+.header h1 {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.header p {
+    margin-top: 7px;
+    color: #dce6fa;
+    font-size: 14px;
+}
+
+/* Main Container */
+.container {
+    width: 86%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* Welcome Section */
+.welcome {
+    margin-bottom: 28px;
+}
+
+.welcome h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.welcome p {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Cards */
+.card {
+    background: var(--white);
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.card h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 22px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #39465c;
+    margin-bottom: 8px;
+    margin-top: 17px;
+}
+
+/* Inputs */
+input,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d7deea;
+    border-radius: 8px;
+    background: #fbfcfe;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(49, 87, 164, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #a0aabc;
+}
+
+/* Buttons */
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(49, 87, 164, 0.18);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#submitBtn {
+    margin-top: 22px;
+    min-width: 170px;
+}
+
+/* Messages */
+.message {
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.message:empty {
+    display: none;
+}
+
+/* Deliverable List */
+#deliverables {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.deliverable-item {
+    background: #fbfcff;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 22px;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.deliverable-item:hover {
+    border-color: #b8c8e7;
+    box-shadow: 0 5px 16px rgba(30, 50, 90, 0.06);
+}
+
+.deliverable-item h3 {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.deliverable-item p {
+    color: #596579;
+    font-size: 13px;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* GitHub Link */
+.deliverable-item a {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.deliverable-item a:hover {
+    text-decoration: underline;
+}
+
+/* Status Text */
+.deliverable-item p strong {
+    color: var(--navy);
+}
+
+/* Review Actions */
+.review-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.approve-btn {
+    background: var(--success);
+}
+
+.approve-btn:hover {
+    background: #106b48;
+}
+
+.changes-btn {
+    background: var(--warning);
+}
+
+.changes-btn:hover {
+    background: #956017;
+}
+
+/* Feedback */
+.feedback {
+    margin-top: 15px;
+    min-height: 80px;
+}
+
+/* Empty / Loading Text */
+#deliverables > p {
+    color: var(--muted);
+    font-size: 14px;
+    padding: 15px 0;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        padding: 25px 6%;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .welcome h2 {
+        font-size: 21px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .review-actions {
+        flex-direction: column;
+    }
+
+    .review-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .header h1 {
+        font-size: 19px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    #submitBtn {
+        width: 100%;
+    }
+}
